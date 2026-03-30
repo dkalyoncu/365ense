@@ -1,0 +1,30 @@
+{
+  "objectName": "SalesTable",
+  "objectType": "Table",
+  "sections": [
+    {
+      "title": "General Properties",
+      "type": "property_grid",
+      "items": [
+        {"label": "Label", "value": "@SYS25545"},
+        {"label": "Table Group", "value": "Main"}
+      ]
+    },
+    {
+      "title": "Delete Actions",
+      "type": "list_view",
+      "items": [
+        {"title": "SalesLine", "subtitle": "Cascade"},
+        {"title": "InventTrans", "subtitle": "Restricted"}
+      ]
+    },
+    {
+      "title": "Relations",
+      "type": "list_view",
+      "items": [
+        {"title": "CustTable", "subtitle": "AccountNum == AccountNum"},
+        {"title": "Currency", "subtitle": "CurrencyCode == CurrencyCode"}
+      ]
+    }
+  ]
+}
