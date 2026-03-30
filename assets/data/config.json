@@ -1,0 +1,19 @@
+{
+  "TABLE": [
+    { "tagStartsWith": "AxTableField", "title": "TABLO ALANLARI" },
+    { "tag": "AxTableRelation", "title": "İLİŞKİLER (RELATIONS)" },
+    { "tag": "Method", "title": "METOTLAR & X++ KODLARI" }
+  ],
+  "CLASS": [
+    { "tag": "Declaration", "title": "GLOBAL DEĞİŞKENLER (DECLARATION)" },
+    { "tag": "Method", "title": "METOTLAR & X++ KODLARI" }
+  ],
+  "FORM": [
+    { "tag": "AxFormDataSource", "title": "VERİ KAYNAKLARI (DATA SOURCES)" },
+    { "tag": "AxFormControl", "title": "FORM KONTROLLERİ" },
+    { "tag": "Method", "title": "METOTLAR & X++ KODLARI" }
+  ],
+  "DEFAULT": [
+    { "tag": "Method", "title": "TÜM METOTLAR" }
+  ]
+}
